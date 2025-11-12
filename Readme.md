@@ -33,6 +33,7 @@
 - กำหนดค่า
   - Alias: demo-react
   - Physical path: D:/iis/demo-react
+- Sites -> "Default Web Site" -> คลิ๊กขวา demo-react -> เลือก "Convert to Application"
 
 # 🧩 3. build + วางไฟล์ใน folder iis Virtual directory demo-react + web.config
 
